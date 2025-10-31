@@ -1,0 +1,133 @@
+
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>TOLGA & AYA — Undangan</title>
+<meta name="description" content="Undangan Tolga & Cahaya — 20 Mei 2026 — Izmir, Turki" />
+<style>
+:root{
+  --bg:#07120b; --soft:#eef7f2; --muted:#9fbfab; --green:#6aa776; --accent:#c7d4cc;
+}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(circle at 10% 10%, rgba(106,167,118,0.06), transparent 12%),var(--bg);color:var(--soft);font-family:Inter,system-ui,-apple-system,'Segoe UI',Roboto,Arial}
+main{max-width:900px;margin:24px auto;padding:18px}
+.hero{background:linear-gradient(180deg, rgba(0,0,0,0.35), transparent);border-radius:16px;padding:36px;border:1px solid rgba(255,255,255,0.04)}
+.bismillah{font-family:'Scheherazade New',serif;color:var(--green);font-size:18px}
+h1{font-size:36px;margin:8px 0}
+.lead{color:var(--muted);margin:0 0 12px}
+.meta{display:flex;gap:12px;flex-wrap:wrap;margin-top:14px}
+.meta .item{background:rgba(255,255,255,0.02);padding:12px;border-radius:10px;border:1px solid rgba(255,255,255,0.02);min-width:170px}
+.card{background:rgba(255,255,255,0.02);border-radius:12px;padding:16px;border:1px solid rgba(255,255,255,0.03)}
+.center{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.btn{background:linear-gradient(90deg,var(--green),var(--accent));color:#07120a;padding:10px 14px;border-radius:12px;border:none;cursor:pointer;font-weight:700}
+.footer{margin-top:28px;text-align:center;color:var(--muted);font-size:13px}
+.qr{display:inline-block;margin-left:8px}
+@media(max-width:720px){h1{font-size:28px}}
+.intro-title{opacity:0;transform:translateY(8px) scale(0.99);animation:introShow 1s ease forwards 0.25s}
+@keyframes introShow{to{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<main>
+  <div class="hero card">
+    <div class="bismillah">بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيم</div>
+    <h1>Tolga &amp; Cahaya</h1>
+    <p class="lead">20 Mei 2026 — Izmir, Turki</p>
+    <div class="meta">
+      <div class="item"><strong>Akad</strong><div class="muted">09:00 WIB</div></div>
+      <div class="item"><strong>Resepsi</strong><div class="muted">11:00 - 13:00 WIB</div></div>
+      <div class="item"><strong>Lokasi</strong><div class="muted">Izmir, Turki</div></div>
+    </div>
+    <div style="margin-top:14px" class="center">
+      <button class="btn" onclick="document.getElementById('rsvpName').focus()">Konfirmasi Kehadiran</button>
+      <div style="color:var(--muted)">Tema: Turki — Indonesia • Hijau lembut</div>
+    </div>
+  </div>
+
+  <section class="card">
+    <h2>Doa &amp; Ayat</h2>
+    <blockquote style="border-left:3px solid rgba(106,167,118,0.12);padding-left:12px;color:var(--muted)">
+      "Dan di antara tanda-tanda (kebesaran)-Nya ialah Dia menciptakan untukmu istri-istri dari jenismu sendiri, supaya kamu merasa tenteram kepadanya..." — <strong>QS. Ar-Rum:21</strong>
+    </blockquote>
+    <p style="color:var(--muted)"><em>Turkish:</em> Evliliğimizin, huzur ve imanla dolu bir yuva olmasını dileriz.</p>
+  </section>
+
+  <section class="card">
+    <h2>Rangka Acara</h2>
+    <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:10px">
+      <div style="min-width:220px"><strong>08:30</strong><div style="color:var(--muted)">Tamu mulai hadir &amp; persiapan</div></div>
+      <div style="min-width:220px"><strong>09:00</strong><div style="color:var(--muted)">Akad Nikah</div></div>
+      <div style="min-width:220px"><strong>10:30</strong><div style="color:var(--muted)">Sesi doa bersama</div></div>
+      <div style="min-width:220px"><strong>11:00 - 13:00</strong><div style="color:var(--muted)">Resepsi &amp; jamuan</div></div>
+    </div>
+    <p style="color:var(--muted);margin-top:12px"><em>Turkish:</em> Ailemizle birlikte bu mutluluğu paylaşmaya davetlisiniz.</p>
+  </section>
+
+  <section class="card">
+    <h2>Lokasi</h2>
+    <p style="color:var(--muted)">Izmir, Turki (detail alamat akan diberikan melalui kontak tamu terdaftar)</p>
+  </section>
+
+  <section class="card">
+    <h2>Konfirmasi Kehadiran (RSVP)</h2>
+    <p style="color:var(--muted)">Klik tombol WhatsApp untuk mengirim konfirmasi langsung ke nomor kami.</p>
+    <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:10px">
+      <input id="rsvpName" placeholder="Nama lengkap*" style="padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:var(--soft);min-width:220px"/>
+      <input id="rsvpCount" placeholder="Jumlah tamu*" style="padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:var(--soft);min-width:120px"/>
+      <input id="rsvpWA" placeholder="Nomor/WA (opsional)" style="padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:var(--soft);min-width:180px"/>
+    </div>
+    <textarea id="rsvpMsg" placeholder="Ucapan/doa (opsional)" style="margin-top:10px;padding:12px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:var(--soft);width:100%;min-height:90px"></textarea>
+    <div style="margin-top:10px;display:flex;gap:10px">
+      <button class="btn" id="whatsappBtn">Konfirmasi via WhatsApp</button>
+      <button class="btn" id="copyRsvp" style="background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--soft)">Salin</button>
+    </div>
+    <div id="rsvpInfo" style="margin-top:10px;color:var(--muted)"></div>
+  </section>
+
+  <section style="margin-top:14px;text-align:center">
+    <div style="display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap">
+      <div style="font-size:13px;color:var(--muted)">Terima kasih atas doa & kehadiran Anda</div>
+      <div class="qr" id="qrWrap"></div>
+    </div>
+    <footer class="footer">© Tolga &amp; Cahaya — 20 Mei 2026</footer>
+  </section>
+</main>
+
+<audio id="bgAudio" src="instrumental.wav" loop></audio>
+
+<script>
+const audio = document.getElementById('bgAudio');
+audio.volume = 0.18;
+setTimeout(()=>{ audio.play().catch(()=>{}); }, 400);
+['click','touchstart'].forEach(e=>document.addEventListener(e, ()=>{ if(audio.paused) audio.play().catch(()=>{}); }, {once:true}));
+
+const waNumber = "+6281284860977";
+document.getElementById('whatsappBtn').addEventListener('click', ()=>{
+  const name = document.getElementById('rsvpName').value.trim();
+  const count = document.getElementById('rsvpCount').value.trim();
+  const msg = document.getElementById('rsvpMsg').value.trim();
+  if(!name || !count){ document.getElementById('rsvpInfo').textContent='Mohon isi nama dan jumlah tamu.'; return; }
+  const text = encodeURIComponent('Assalamu\'alaikum, saya '+name+' konfirmasi hadir ('+count+') - '+msg);
+  const url = 'https://wa.me/'+waNumber.replace('+','')+'?text='+text;
+  window.open(url,'_blank');
+});
+
+document.getElementById('copyRsvp').addEventListener('click', ()=>{
+  const name = document.getElementById('rsvpName').value.trim();
+  const count = document.getElementById('rsvpCount').value.trim();
+  const msg = document.getElementById('rsvpMsg').value.trim();
+  if(!name || !count){ document.getElementById('rsvpInfo').textContent='Mohon isi nama dan jumlah tamu.'; return; }
+  const txt = 'RSVP - Tolga & Cahaya\nNama: '+name+'\nJumlah Tamu: '+count+'\nUcapan: '+msg;
+  navigator.clipboard?.writeText(txt).then(()=>{ document.getElementById('rsvpInfo').textContent='Teks disalin. Silakan paste di WhatsApp.' }).catch(()=>{ document.getElementById('rsvpInfo').textContent='Tidak dapat menyalin otomatis.' });
+});
+
+const targetUrl = encodeURIComponent("https://<username>.github.io/tolga-aya/");
+const qr = document.createElement('img');
+qr.src = 'https://chart.googleapis.com/chart?cht=qr&chs=150x150&chl='+targetUrl;
+qr.alt='QR';
+qr.style.width='72px'; qr.style.height='72px'; qr.style.borderRadius='8px';
+document.getElementById('qrWrap').appendChild(qr);
+</script>
+</body></html>
